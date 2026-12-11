@@ -5,7 +5,7 @@
     "minor": 0,
     "patch": 0
   },
-  "timestamp": "2026-10-14T08:26:45.752Z",
+  "timestamp": "2026-12-11T00:13:46.447Z",
   "chains": [
     {
       "chainId": 1,
@@ -552,6 +552,14 @@
           "decimals": 18,
           "chainId": 137,
           "logoURI": "https://assets.coingecko.com/coins/images/4713/large/matic-token-icon.png"
+        },
+        {
+          "name": "MELEGA",
+          "address": "0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
+          "ticker": "MARCO",
+          "decimals": 18,
+          "chainId": 137,
+          "logoURI": "https://marco.melega.ai/brand/marco-logo-canonical.png"
         }
       ]
     },
