@@ -5,7 +5,7 @@
     "minor": 0,
     "patch": 0
   },
-  "timestamp": "2026-10-14T08:26:45.613Z",
+  "timestamp": "2026-12-12T18:50:06.169Z",
   "chains": [
     {
       "chainId": 1,
@@ -192,6 +192,14 @@
           "decimals": 6,
           "chainId": 30000000000001,
           "logoURI": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png"
+        },
+        {
+          "name": "Gourdes",
+          "address": "AzVZRbvEziY8pkQfEBACnLvjgP65MnBXSTLR7CiBmjyw",
+          "ticker": "GOURDES",
+          "decimals": 9,
+          "chainId": 30000000000001,
+          "logoURI": "https://gourdes.finance/m/dbc946e7cb9bb6f1d073f50b7648deaf.png"
         }
       ]
     },
@@ -352,6 +360,14 @@
           "address": "0xF4d97F2da56e8c3098f3a8D538DB630A2606a024",
           "decimals": 18,
           "logoURI": "https://assets.coingecko.com/coins/images/68436/standard/DIEM_SeaMid_-_200px.png"
+        },
+        {
+          "name": "Gourdes",
+          "address": "0xB614b287dA2BD9574181cF9CCA8D049d26AF22d0",
+          "ticker": "GOURDES",
+          "decimals": 18,
+          "chainId": 8453,
+          "logoURI": "https://gourdes.finance/m/dbc946e7cb9bb6f1d073f50b7648deaf.png"
         }
       ]
     },
