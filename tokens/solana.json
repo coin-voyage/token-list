@@ -53,5 +53,13 @@
     "decimals": 6,
     "chainId": 30000000000001,
     "logoURI": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png"
+  },
+  {
+    "name": "Gourdes",
+    "address": "AzVZRbvEziY8pkQfEBACnLvjgP65MnBXSTLR7CiBmjyw",
+    "ticker": "GOURDES",
+    "decimals": 9,
+    "chainId": 30000000000001,
+    "logoURI": "https://gourdes.finance/m/dbc946e7cb9bb6f1d073f50b7648deaf.png"
   }
 ]
